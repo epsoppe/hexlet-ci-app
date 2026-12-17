@@ -31,6 +31,9 @@ jobs:
         run: mise run setup
       - name: Test
         run: mise run test
+      - name: Test
+        run: mise run test
+
 
   verify:
     name: CI result
